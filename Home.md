@@ -121,8 +121,8 @@ Then, navigate to 127.0.0.1:4000 in your web browser to access the MLflow tracki
 
 For detailed information on using SeqLab, please refer to the following sections in the documentation:
 
-- [Data](docs/data.md)
-- [Models](docs/models.md)
+- [Data](Data.md)
+- [Models](Models.md)
 - [Evaluation](docs/evaluation.md)
 - [Optimization](docs/optimization.md)
 - [Monitoring](docs/monitoring.md)
