@@ -1,5 +1,3 @@
-# SeqLab
-
 Welcome to **SeqLab**! This project provides a comprehensive framework for training and evaluating various machine learning models, focusing on multi-feature sequential categorical data.
 
 ## Table of Contents
