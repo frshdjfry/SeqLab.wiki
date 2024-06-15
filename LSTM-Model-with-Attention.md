@@ -4,18 +4,18 @@ The LSTM Model with Attention enhances the standard LSTM model by incorporating 
 
 #### Theory
 
-The LSTM Model with Attention calculates a context vector \( c_t \) at each time step as a weighted sum of the LSTM's hidden states \( h_i \), using computed attention scores \( \alpha_t \):
+The LSTM Model with Attention calculates a context vector $\( c_t \)$ at each time step as a weighted sum of the LSTM's hidden states $\( h_i \)$, using computed attention scores $\( \alpha_t \)$:
 
-\[ c_t = \sum_{i} \alpha_{ti} h_i \]
+$\ c_t = \sum_{i} \alpha_{ti} h_i \$
 
 where:
-- \( \alpha_{ti} \) are the attention scores, computed as:
+- $\( \alpha_{ti} \)$ are the attention scores, computed as:
 
-\[ \alpha_{ti} = \frac{\exp(e_{ti})}{\sum_{k} \exp(e_{tk})} \]
+$\ \alpha_{ti} = \frac{\exp(e_{ti})}{\sum_{k} \exp(e_{tk})} \$
 
-- \( e_{ti} \) is the alignment score, which measures how well the inputs around position \( t \) and \( i \) match.
+- $\( e_{ti} \)$ is the alignment score, which measures how well the inputs around position $\( t \)$ and $\( i \)$ match.
 
-The model then combines this context vector with the LSTM's current output through a concatenation operation, followed by a linear transformation to produce the final output \( y_t \). This method allows the model to dynamically focus on relevant portions of the input sequence.
+The model then combines this context vector with the LSTM's current output through a concatenation operation, followed by a linear transformation to produce the final output $\( y_t \)$. This method allows the model to dynamically focus on relevant portions of the input sequence.
 
 #### Data Encoding and Training
 
