@@ -8,7 +8,7 @@ This section provides detailed documentation for the machine learning models ava
 
 - [Markov Model](Markov-Model)
 - [Variable Order Markov Model](Variable-Order-Markov-Model)
-- [LSTMModel](docs/models/lstmmodel.md)
+- [LSTM Model](LSTM-Model)
 - [LSTMModelWithAttention](docs/models/lstmmodelwithattention.md)
 - [TransformerModel](docs/models/transformermodel.md)
 - [GPTModel](docs/models/gptmodel.md)
