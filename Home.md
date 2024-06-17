@@ -121,9 +121,9 @@ For detailed information on using SeqLab, please refer to the following sections
 
 - [Data](Data)
 - [Models](Models)
-- [Evaluation](docs/evaluation.md)
-- [Optimization](docs/optimization.md)
-- [Monitoring](docs/monitoring.md)
+- [Evaluation](Evaluation)
+- [Optimization](Optimization)
+- [Monitoring](Monitoring)
 
 ### Contributing
 
