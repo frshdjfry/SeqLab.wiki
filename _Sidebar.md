@@ -1,5 +1,5 @@
 * Home
-  - [Introduction](#introduction)
+  - [Introduction](Home#introduction)
   - [Key Features](#key-features)
   - [Getting Started](#getting-started)
     + [Installation](#installation)
