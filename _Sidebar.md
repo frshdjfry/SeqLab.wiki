@@ -1,12 +1,12 @@
-* Home
+* [[Home]]
   - [Introduction](Home#introduction)
-  - [Key Features](#key-features)
-  - [Getting Started](#getting-started)
-    + [Installation](#installation)
-    + [Data Representation](#data-representation)
-    + [Configuration](#configuration)
-    + [Running the Experiment](#running-the-experiment)
-    + [Monitoring the Experiment](#monitoring-the-experiment)
+  - [Key Features](Home#key-features)
+  - [Getting Started](Home#getting-started)
+    + [Installation](Home#installation)
+    + [Data Representation](Home#data-representation)
+    + [Configuration](Home#configuration)
+    + [Running the Experiment](Home#running-the-experiment)
+    + [Monitoring the Experiment](Home#monitoring-the-experiment)
 * Full documentation
     - [Data](Data)
     - [Models](Models)
