@@ -23,7 +23,7 @@ A:min E:min F:maj G:maj A:min C:maj G:maj
 
 SeqLab enables the development of models that learn from such sequences and predict the subsequent chord in the progression. This capability is essential for applications in areas such as music generation and sequence prediction in natural language processing.
 
-![SeqLab Overview](docs/images/SeqLab_overview.jpg)
+![SeqLab Overview](https://github.com/frshdjfry/SeqLab/blob/master/docs/images/SeqLab_overview.jpg)
 
 ### Key Features
 
