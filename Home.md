@@ -110,7 +110,7 @@ mlflow ui --port=4000
 
 Then, navigate to 127.0.0.1:4000 in your web browser to access the MLflow tracking UI.
 
-![MLflow Experiment Tracking](docs/images/mlflow_video.gif)
+![MLflow Experiment Tracking](https://github.com/frshdjfry/SeqLab/blob/master/docs/images/mlflow_video.gif)
 *Figure: Visualizing experiment tracking with MLflow in SeqLab. Each experiment set is named after its dimensionality and contains multiple models. Each model is evaluated using different folds of data, with multiple trials per fold to optimize hyperparameters. The MLflow UI stores metrics, evaluation results, and important experiment tags for each run, allowing detailed analysis and comparison of model performance.*
 
 
